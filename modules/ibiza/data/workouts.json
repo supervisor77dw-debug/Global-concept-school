@@ -1,0 +1,42 @@
+[
+    {
+        "id": "ibiza-w-001",
+        "title": "Sunrise Energizer",
+        "category": "energy",
+        "durationMin": 15,
+        "structure": ["warmup", "main", "cooldown", "slowdown"],
+        "musicTags": ["sunset_beats", "luxury_lounge"],
+        "equipment": [],
+        "setting": ["home", "outdoor"]
+    },
+    {
+        "id": "ibiza-w-002",
+        "title": "Postural Alignment",
+        "category": "elegance",
+        "durationMin": 20,
+        "structure": ["warmup", "main", "cooldown", "slowdown"],
+        "musicTags": ["elegance_piano", "luxury_lounge"],
+        "equipment": ["mat"],
+        "setting": ["home", "home_equipment", "pilates_yoga"]
+    },
+    {
+        "id": "ibiza-w-003",
+        "title": "Office De-Stress",
+        "category": "stress_release",
+        "durationMin": 10,
+        "structure": ["warmup", "main", "cooldown", "slowdown"],
+        "musicTags": ["luxury_lounge"],
+        "equipment": ["chair"],
+        "setting": ["office"]
+    },
+    {
+        "id": "ibiza-w-004",
+        "title": "Full Body Sculpt",
+        "category": "energy",
+        "durationMin": 25,
+        "structure": ["warmup", "main", "cooldown", "slowdown"],
+        "musicTags": ["sunset_beats", "rnb_glow"],
+        "equipment": ["dumbbells", "mat"],
+        "setting": ["gym", "home_equipment"]
+    }
+]
