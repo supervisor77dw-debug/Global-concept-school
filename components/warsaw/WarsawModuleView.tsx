@@ -27,7 +27,7 @@ const WarsawModuleView: React.FC<WarsawModuleViewProps> = ({ module, onBack }) =
     return <WarsawOnboarding module={module} onBack={onBack} />;
   }
 
-  const tabs: { id: WarsawTab; icon: React.FC<{className?: string}>; label: string }[] = [
+  const tabs: { id: WarsawTab; icon: React.FC<{ className?: string }>; label: string }[] = [
     { id: 'dashboard', icon: DashboardIcon, label: t('warsaw.tab.dashboard') },
     { id: 'rite', icon: RiteIcon, label: t('warsaw.tab.rite') },
     { id: 'lab', icon: LabIcon, label: t('warsaw.tab.lab') },
@@ -37,19 +37,19 @@ const WarsawModuleView: React.FC<WarsawModuleViewProps> = ({ module, onBack }) =
 
   const renderContent = () => {
     switch (activeTab) {
-        case 'dashboard': return <WarsawDashboardTab module={module} />;
-        case 'rite': return <WarsawTheRiteTab module={module} />;
-        case 'lab': return <WarsawLabTab module={module} />;
-        case 'gala': return <WarsawGalaTab module={module} />;
-        case 'profile': return <div className="text-center p-8"><h2 className="text-2xl font-bold">Profile</h2><p className="text-gray-500">Coming soon.</p></div>;
-        default: return <WarsawDashboardTab module={module} />;
+      case 'dashboard': return <WarsawDashboardTab module={module} />;
+      case 'rite': return <WarsawTheRiteTab module={module} />;
+      case 'lab': return <WarsawLabTab module={module} />;
+      case 'gala': return <WarsawGalaTab module={module} />;
+      case 'profile': return <div className="text-center p-8"><h2 className="text-2xl font-bold">{t('warsaw.tab.profile')}</h2><p className="text-gray-500">{t('module.comingSoon')}</p></div>;
+      default: return <WarsawDashboardTab module={module} />;
     }
   };
 
   return (
     <div className="bg-gray-900 min-h-screen text-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
-         <button onClick={onBack} className="flex items-center text-sm text-gray-400 hover:text-white mb-6 group">
+        <button onClick={onBack} className="flex items-center text-sm text-gray-400 hover:text-white mb-6 group">
           <ArrowLeftIcon className="w-5 h-5 mr-2 transform group-hover:-translate-x-1 transition-transform" />
           {t('module.backToMap')}
         </button>
@@ -60,7 +60,7 @@ const WarsawModuleView: React.FC<WarsawModuleViewProps> = ({ module, onBack }) =
                 <WarsawLogoIcon className="h-8 w-8 text-black" />
               </div>
               <div>
-                <span className="text-xs font-semibold text-amber-400 bg-amber-500/20 px-2 py-0.5 rounded-full">MASTER TIER MODULE</span>
+                <span className="text-xs font-semibold text-amber-400 bg-amber-500/20 px-2 py-0.5 rounded-full">{t('warsaw.module.subtitle')}</span>
                 <h1 className="text-3xl font-bold text-white tracking-tight">{module.theme}</h1>
               </div>
             </div>

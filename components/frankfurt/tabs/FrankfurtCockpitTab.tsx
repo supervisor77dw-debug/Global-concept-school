@@ -17,7 +17,7 @@ const FrankfurtCockpitTab: React.FC = () => {
                 <h2 className="text-3xl font-bold text-white tracking-tight">{t('frankfurt.cockpit.title')}</h2>
                 <p className="text-gray-400 mt-1">{t('frankfurt.cockpit.subtitle')}</p>
             </div>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
                 {/* Prestige KPI Index */}
                 {flags.frankfurt.sv.kpiPrestigeIndex && (
@@ -43,16 +43,16 @@ const FrankfurtCockpitTab: React.FC = () => {
 
                     {/* Micro-Lessons */}
                     <div className="bg-gray-800/50 p-6 rounded-lg">
-                         <h4 className="text-lg font-semibold text-gray-300">{t('frankfurt.cockpit.lessons.title')}</h4>
-                         <div className="flex flex-wrap gap-2 mt-3">
-                            <button className="text-xs bg-gray-700 text-gray-300 py-1 px-3 rounded-full hover:bg-gray-600">Zahlen lesen lernen</button>
-                            <button className="text-xs bg-gray-700 text-gray-300 py-1 px-3 rounded-full hover:bg-gray-600">KPIs verbessern</button>
-                         </div>
+                        <h4 className="text-lg font-semibold text-gray-300">{t('frankfurt.cockpit.lessons.title')}</h4>
+                        <div className="flex flex-wrap gap-2 mt-3">
+                            <button className="text-xs bg-gray-700 text-gray-300 py-1 px-3 rounded-full hover:bg-gray-600">{t('frankfurt.cockpit.lessons.learnNumbers')}</button>
+                            <button className="text-xs bg-gray-700 text-gray-300 py-1 px-3 rounded-full hover:bg-gray-600">{t('frankfurt.cockpit.lessons.improveKPIs')}</button>
+                        </div>
                     </div>
-                     {/* Reports */}
-                     <div className="bg-gray-800/50 p-6 rounded-lg">
-                         <h4 className="text-lg font-semibold text-gray-300">{t('frankfurt.cockpit.reports.title')}</h4>
-                         <button className="mt-3 bg-white/10 text-white font-bold py-2 px-4 rounded-lg hover:bg-white/20">
+                    {/* Reports */}
+                    <div className="bg-gray-800/50 p-6 rounded-lg">
+                        <h4 className="text-lg font-semibold text-gray-300">{t('frankfurt.cockpit.reports.title')}</h4>
+                        <button className="mt-3 bg-white/10 text-white font-bold py-2 px-4 rounded-lg hover:bg-white/20">
                             {t('frankfurt.cockpit.reports.cta')}
                         </button>
                     </div>
